@@ -1,5 +1,5 @@
 body{
-    background: rgb(8, 0, 0);
+    background: rgb(143, 201, 255);
 }
 
 .cuadrado{
@@ -14,30 +14,30 @@ body{
 .techo{
     width: 0;
     height: 0;
-    border-left: 100px solid transparent;
-    border-right: 100px solid transparent;
-    border-bottom: 100px solid brown;
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-bottom: 150px solid brown;
     position: absolute;
-    top: 90px;
-    left: 100px;
+    top: 350px;
+    left: 600px;
 }
 
 .casa{
-    width: 190px;
-    height: 160px;
+    width: 290px;
+    height: 260px;
     background: beige;
     position: absolute;
-    top: 190px;
-    left: 105px;
+    top: 500px;
+    left: 605px;
 }
 
 .puerta{
-    width: 40px;
-    height: 60px;
+    width: 60px;
+    height: 80px;
     background: rgb(101, 40, 4);
     position: absolute;
     bottom: 50px;
-    left: 180px;
+    left: 720px;
 }
 
 .ventana{
@@ -45,16 +45,16 @@ body{
   height: 60px;
   background: rgb(1, 58, 114);
   position:absolute;
-  top: 210px;
-  left: 115px;
+  top: 550px;
+  left: 643px;
 }
 
 .pasto{
-width: 400px;
-  height: 50px;
+width: 1500px;
+  height: 100px;
   background: rgb(2, 57, 14);
   position:absolute;
-  top: 350px;
+  top: 750px;
   left: 0px;
 }
 
@@ -63,22 +63,22 @@ width: 60px;
   height: 60px;
   background: rgb(1, 58, 114);
   position:absolute;
-  top: 210px;
-  left: 225px;
+  top: 549px;
+  left: 790px;
 }
 
 .arbol{
     position: absolute;
     bottom: 19px;
-    left: 5px;
+    left: 300px;
 }
 
 .hojas{
-    width: 90px;
-    height: 90px;
+    width: 100px;
+    height: 100px;
     background: green;
     border-radius: 50%;
-    margin-left: 3px;
+    margin-left: 2px;
 }
 
 .tronco{
@@ -88,13 +88,13 @@ width: 60px;
     margin: auto;
 }
 .sol{
-    width: 80px;
-    height: 80px;
+    width: 200px;
+    height: 200px;
     background: yellow;
     border-radius: 50%;
     position: absolute;
-    top: -195px;
-    right: -260px;
+    top: -600px;
+    right: -1000px;
 }
 .nube{
     width: 100px;
@@ -102,7 +102,7 @@ width: 60px;
     background: white;
     border-radius: 50px;
     position: absolute;
-    top: -170px;
+    top: -470px;
     left: 60px;
 }
 .nubedos{
@@ -111,6 +111,6 @@ width: 60px;
     background: white;
     border-radius: 50px;
     position: absolute;
-    top: -185px;
-    left: 20px;
+    top: -450px;
+    left: 100px;
 }
